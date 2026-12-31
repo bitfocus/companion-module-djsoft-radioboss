@@ -5,8 +5,8 @@
   "description": "Remote control of DJ Soft's Radio BOSS software. Extended edition by MJS — animated toggle feedbacks, Smart Conn/Disc confirm, boolean feedbacks with PNG/colour support.",
   "version": "2.0.0",
   "license": "MIT",
-  "repository": "git+https://github.com/7tech7/companion-module-djsoft-radioboss.git",
-  "bugs": "https://github.com/7tech7/companion-module-djsoft-radioboss/issues",
+  "repository": "git+https://github.com/bitfocus/companion-module-djsoft-radioboss.git",
+  "bugs": "https://github.com/bitfocus/companion-module-djsoft-radioboss/issues",
   "maintainers": [
     {
       "name": "Marckenson John",

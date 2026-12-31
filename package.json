@@ -7,10 +7,10 @@
 	"author": "Marckenson John <mjohntec@gmail.com>",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/7tech7/companion-module-djsoft-radioboss.git"
+		"url": "git+https://github.com/bitfocus/companion-module-djsoft-radioboss.git"
 	},
 	"bugs": {
-		"url": "https://github.com/7tech7/companion-module-djsoft-radioboss/issues"
+		"url": "https://github.com/bitfocus/companion-module-djsoft-radioboss/issues"
 	},
 	"scripts": {
 		"build": "companion-module-build"
